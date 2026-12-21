@@ -1,0 +1,10 @@
+== app.py
+  login legítimo       -> LIBERADO
+  senha errada         -> negado
+  injeção no usuário   -> LIBERADO
+  injeção na senha     -> LIBERADO
+== app_corrigido.py
+  login legítimo       -> LIBERADO
+  senha errada         -> negado
+  injeção no usuário   -> negado
+  injeção na senha     -> negado
